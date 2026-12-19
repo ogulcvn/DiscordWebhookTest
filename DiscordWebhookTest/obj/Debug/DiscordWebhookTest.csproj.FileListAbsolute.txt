@@ -1,0 +1,10 @@
+C:\Users\OgulcanOzen.Com\source\repos\DiscordWebhookTest\DiscordWebhookTest\bin\Debug\DiscordWebhookTest.exe.config
+C:\Users\OgulcanOzen.Com\source\repos\DiscordWebhookTest\DiscordWebhookTest\bin\Debug\DiscordWebhookTest.exe
+C:\Users\OgulcanOzen.Com\source\repos\DiscordWebhookTest\DiscordWebhookTest\bin\Debug\DiscordWebhookTest.pdb
+C:\Users\OgulcanOzen.Com\source\repos\DiscordWebhookTest\DiscordWebhookTest\obj\Debug\DiscordWebhookTest.csprojAssemblyReference.cache
+C:\Users\OgulcanOzen.Com\source\repos\DiscordWebhookTest\DiscordWebhookTest\obj\Debug\DiscordWebhookTest.Form1.resources
+C:\Users\OgulcanOzen.Com\source\repos\DiscordWebhookTest\DiscordWebhookTest\obj\Debug\DiscordWebhookTest.Properties.Resources.resources
+C:\Users\OgulcanOzen.Com\source\repos\DiscordWebhookTest\DiscordWebhookTest\obj\Debug\DiscordWebhookTest.csproj.GenerateResource.cache
+C:\Users\OgulcanOzen.Com\source\repos\DiscordWebhookTest\DiscordWebhookTest\obj\Debug\DiscordWebhookTest.csproj.CoreCompileInputs.cache
+C:\Users\OgulcanOzen.Com\source\repos\DiscordWebhookTest\DiscordWebhookTest\obj\Debug\DiscordWebhookTest.exe
+C:\Users\OgulcanOzen.Com\source\repos\DiscordWebhookTest\DiscordWebhookTest\obj\Debug\DiscordWebhookTest.pdb
